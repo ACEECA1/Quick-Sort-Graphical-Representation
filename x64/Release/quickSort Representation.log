@@ -1,0 +1,56 @@
+﻿  main.cpp
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(71,69): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(71,69): warning C4244:         with
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(71,69): warning C4244:         [
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(71,69): warning C4244:             T=unsigned int
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(71,69): warning C4244:         ]
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(72,70): warning C4244: 'argument': conversion from 'T' to 'T', possible loss of data
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(72,70): warning C4244:         with
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(72,70): warning C4244:         [
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(72,70): warning C4244:             T=unsigned int
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(72,70): warning C4244:         ]
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(72,70): warning C4244:         and
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(72,70): warning C4244:         [
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(72,70): warning C4244:             T=float
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(72,70): warning C4244:         ]
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(74,17): warning C4244: 'initializing': conversion from 'T' to 'float', possible loss of data
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(74,17): warning C4244:         with
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(74,17): warning C4244:         [
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(74,17): warning C4244:             T=unsigned int
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(74,17): warning C4244:         ]
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(75,50): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(75,50): warning C4244:         with
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(75,50): warning C4244:         [
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(75,50): warning C4244:             T=unsigned int
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(75,50): warning C4244:         ]
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(90,77): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(90,77): warning C4244:         with
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(90,77): warning C4244:         [
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(90,77): warning C4244:             T=unsigned int
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(90,77): warning C4244:         ]
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(91,78): warning C4244: 'argument': conversion from 'T' to 'T', possible loss of data
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(91,78): warning C4244:         with
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(91,78): warning C4244:         [
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(91,78): warning C4244:             T=unsigned int
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(91,78): warning C4244:         ]
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(91,78): warning C4244:         and
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(91,78): warning C4244:         [
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(91,78): warning C4244:             T=float
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(91,78): warning C4244:         ]
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(93,25): warning C4244: 'initializing': conversion from 'T' to 'float', possible loss of data
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(93,25): warning C4244:         with
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(93,25): warning C4244:         [
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(93,25): warning C4244:             T=unsigned int
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(93,25): warning C4244:         ]
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(94,58): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(94,58): warning C4244:         with
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(94,58): warning C4244:         [
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(94,58): warning C4244:             T=unsigned int
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(94,58): warning C4244:         ]
+C:\Users\MON PC\Desktop\C++\quickSort Representation\quickSort Representation\main.cpp(100,56): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  Generating code
+  1 of 89 functions ( 1.1%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  quickSort Representation.vcxproj -> C:\Users\MON PC\Desktop\C++\quickSort Representation\x64\Release\quickSort Representation.exe
